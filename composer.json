@@ -1,0 +1,48 @@
+{
+    "name": "ommicom/ommicom-mail-php",
+    "description": "OmmicomMail for PHP library.",
+    "keywords": ["ommicommail", "mail", "email"],
+    "license": "MIT",
+    "homepage":"https://github.com/scoppy9201/OmmicomMail",
+    "authors": [
+        {
+            "name": "Adam Cooke",
+            "email": "me@adamcooke.io"
+        },
+        {
+            "name": "Josh Grant",
+            "email": "josh@grantj.io"
+        },
+        {
+            "name": "William Hall",
+            "email": "william.hall@synergitech.co.uk"
+        }
+    ],
+    "type": "library",
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "guzzlehttp/guzzle": "^6 || ^7"
+    },
+    "autoload": {
+        "psr-4": {
+            "OmmicomMail\\": "src/"
+        }
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^1.10",
+        "phpunit/phpunit": "^9.6",
+        "symplify/easy-coding-standard": "^12.3"
+    },
+    "scripts": {
+        "test": [
+            "ecs",
+            "phpunit",
+            "phpstan"
+        ]
+    },
+    "config": {
+        "platform": {
+            "php": "7.4"
+        }
+    }
+}
