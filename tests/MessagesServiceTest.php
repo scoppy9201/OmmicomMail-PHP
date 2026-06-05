@@ -9,8 +9,8 @@ use GuzzleHttp\Client as GuzzleHttpClient;
 use GuzzleHttp\Handler\MockHandler;
 use GuzzleHttp\HandlerStack;
 use GuzzleHttp\Psr7\Response;
-use PHPUnit\Framework\TestCase;
 use OmmicomMail\Client;
+use PHPUnit\Framework\TestCase;
 
 class MessagesServiceTest extends TestCase
 {

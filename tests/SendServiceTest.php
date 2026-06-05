@@ -9,10 +9,10 @@ use GuzzleHttp\Handler\MockHandler;
 use GuzzleHttp\HandlerStack;
 use GuzzleHttp\Middleware;
 use GuzzleHttp\Psr7\Response;
-use PHPUnit\Framework\TestCase;
 use OmmicomMail\Client;
 use OmmicomMail\Send\Message;
 use OmmicomMail\Send\RawMessage;
+use PHPUnit\Framework\TestCase;
 
 class SendServiceTest extends TestCase
 {

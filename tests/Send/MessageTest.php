@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace OmmicomMail\Tests\Send;
 
-use PHPUnit\Framework\TestCase;
 use OmmicomMail\Send\Message;
+use PHPUnit\Framework\TestCase;
 
 class MessageTest extends TestCase
 {

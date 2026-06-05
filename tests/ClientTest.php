@@ -5,9 +5,9 @@ declare(strict_types=1);
 namespace OmmicomMail\Tests;
 
 use GuzzleHttp\Psr7\Response;
-use PHPUnit\Framework\TestCase;
 use OmmicomMail\ApiException;
 use OmmicomMail\Client;
+use PHPUnit\Framework\TestCase;
 
 class ClientTest extends TestCase
 {
